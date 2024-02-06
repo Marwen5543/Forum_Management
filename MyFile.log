@@ -12,3 +12,31 @@
 2024-02-06T21:29:23.985+01:00  INFO 35392 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
 2024-02-06T21:29:24.801+01:00  WARN 35392 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
 2024-02-06T21:29:25.690+01:00  INFO 35392 --- [main] t.e.piDev.ForumManagementApplication     : Started ForumManagementApplication in 4.417 seconds (process running for 4.901)
+2024-02-06T21:40:02.870+01:00  INFO 4256 --- [main] t.e.piDev.ForumManagementApplication     : Starting ForumManagementApplication using Java 17.0.8 with PID 4256 (C:\Users\bough\Desktop\PiDev-Back\target\classes started by bough in C:\Users\bough\Desktop\PiDev-Back)
+2024-02-06T21:40:02.871+01:00  INFO 4256 --- [main] t.e.piDev.ForumManagementApplication     : No active profile set, falling back to 1 default profile: "default"
+2024-02-06T21:40:03.932+01:00  INFO 4256 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2024-02-06T21:40:03.933+01:00  INFO 4256 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.12]
+2024-02-06T21:40:04.006+01:00  INFO 4256 --- [main] o.a.c.c.C.[.[.[/ForumManagement]         : Initializing Spring embedded WebApplicationContext
+2024-02-06T21:40:04.180+01:00  INFO 4256 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2024-02-06T21:40:04.225+01:00  INFO 4256 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.2.7.Final
+2024-02-06T21:40:04.226+01:00  INFO 4256 --- [main] org.hibernate.cfg.Environment            : HHH000406: Using bytecode reflection optimizer
+2024-02-06T21:40:04.341+01:00  INFO 4256 --- [main] o.h.b.i.BytecodeProviderInitiator        : HHH000021: Bytecode provider name : bytebuddy
+2024-02-06T21:40:04.578+01:00  WARN 4256 --- [main] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2024-02-06T21:40:04.785+01:00  INFO 4256 --- [main] o.h.b.i.BytecodeProviderInitiator        : HHH000021: Bytecode provider name : bytebuddy
+2024-02-06T21:40:05.325+01:00  INFO 4256 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2024-02-06T21:40:05.792+01:00  WARN 4256 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2024-02-06T21:40:06.691+01:00  INFO 4256 --- [main] t.e.piDev.ForumManagementApplication     : Started ForumManagementApplication in 4.148 seconds (process running for 4.599)
+2024-02-06T21:40:24.425+01:00  INFO 20740 --- [main] t.e.piDev.ForumManagementApplication     : Starting ForumManagementApplication using Java 17.0.8 with PID 20740 (C:\Users\bough\Desktop\PiDev-Back\target\classes started by bough in C:\Users\bough\Desktop\PiDev-Back)
+2024-02-06T21:40:24.426+01:00  INFO 20740 --- [main] t.e.piDev.ForumManagementApplication     : No active profile set, falling back to 1 default profile: "default"
+2024-02-06T21:40:25.495+01:00  INFO 20740 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2024-02-06T21:40:25.495+01:00  INFO 20740 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.12]
+2024-02-06T21:40:25.565+01:00  INFO 20740 --- [main] o.a.c.c.C.[.[.[/ForumManagement]         : Initializing Spring embedded WebApplicationContext
+2024-02-06T21:40:25.722+01:00  INFO 20740 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2024-02-06T21:40:25.762+01:00  INFO 20740 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.2.7.Final
+2024-02-06T21:40:25.764+01:00  INFO 20740 --- [main] org.hibernate.cfg.Environment            : HHH000406: Using bytecode reflection optimizer
+2024-02-06T21:40:25.877+01:00  INFO 20740 --- [main] o.h.b.i.BytecodeProviderInitiator        : HHH000021: Bytecode provider name : bytebuddy
+2024-02-06T21:40:26.139+01:00  WARN 20740 --- [main] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2024-02-06T21:40:26.357+01:00  INFO 20740 --- [main] o.h.b.i.BytecodeProviderInitiator        : HHH000021: Bytecode provider name : bytebuddy
+2024-02-06T21:40:26.964+01:00  INFO 20740 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2024-02-06T21:40:27.448+01:00  WARN 20740 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2024-02-06T21:40:28.542+01:00  INFO 20740 --- [main] t.e.piDev.ForumManagementApplication     : Started ForumManagementApplication in 4.484 seconds (process running for 4.979)
