@@ -1,31 +1,27 @@
-package tn.esprit.exam.entity;
+package tn.esprit.piDev.entities;
 
-
-import com.fasterxml.jackson.annotation.JsonIgnore;
 import jakarta.persistence.*;
 import lombok.*;
 import lombok.experimental.FieldDefaults;
 
-import java.util.Set;
+import java.io.Serializable;
 
 @Entity
 @Getter
 @Setter
 @AllArgsConstructor
 @NoArgsConstructor
+@Builder
 @ToString
 @FieldDefaults(level = AccessLevel.PRIVATE)
-public class Chambre {
-
+public class Request implements Serializable {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    long idChambre;
+    @Setter(AccessLevel.NONE)
+    long idRequest ;
 
-    long numeroChambre;
+    String cv ;
 
-    @Enumerated(EnumType.STRING)
-    TypeChambre typeChambre;
-
-
-
+    @ManyToOne
+    User userRequest ;
 }

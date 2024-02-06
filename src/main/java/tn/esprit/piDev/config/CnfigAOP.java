@@ -1,4 +1,4 @@
-package tn.esprit.exam.config;
+package tn.esprit.piDev.config;
 
 
 import lombok.extern.slf4j.Slf4j;
@@ -15,20 +15,20 @@ import org.springframework.stereotype.Component;
 @Slf4j
 public class CnfigAOP {
 
-    @Before("execution(* tn.esprit.exam.service.*.*(..))")
+    @Before("execution(* tn.esprit.piDev.services.*.*(..))")
     public void logMethodEntry(JoinPoint joinPoint) {
         String name = joinPoint.getSignature().getName();
         log.info("In method " + name + " : ");
     }
 
 
-    @After("execution(* tn.esprit.exam.service.*.*(..))")
+    @After("execution(* tn.esprit.piDev.services.*.*(..))")
     public void logMethodOut(JoinPoint joinPoint) {
         String name = joinPoint.getSignature().getName();
         log.info("Out of method " + name + " : ");
     }
 
-    @Around("execution(* tn.esprit.exam.service.*.*(..))")
+    @Around("execution(* tn.esprit.piDev.services.*.*(..))")
     public Object profile(ProceedingJoinPoint pjp) throws Throwable
     {
         long start= System.currentTimeMillis();
