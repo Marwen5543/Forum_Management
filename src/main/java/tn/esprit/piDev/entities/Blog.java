@@ -3,6 +3,7 @@ package tn.esprit.piDev.entities;
 import jakarta.persistence.*;
 import lombok.*;
 import lombok.experimental.FieldDefaults;
+import tn.esprit.piDev.entities.enumerations.Categorie;
 
 import java.io.Serializable;
 import java.util.Date;
@@ -28,6 +29,9 @@ public class Blog implements Serializable {
 
     String title ;
 
+    String Image;
+    @Enumerated(EnumType.STRING)
+    Categorie categorie;
     @ManyToOne
     User userBlog ;
 }

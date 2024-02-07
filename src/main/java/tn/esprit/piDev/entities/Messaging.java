@@ -7,27 +7,43 @@ import lombok.experimental.FieldDefaults;
 import java.io.Serializable;
 import java.util.Date;
 
-@Entity
+@Entity(name="CHAT")
 @Getter
 @Setter
 @AllArgsConstructor
-@NoArgsConstructor
 @Builder
 @ToString
 @FieldDefaults(level = AccessLevel.PRIVATE)
+
+
 public class Messaging implements Serializable {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    @Setter(AccessLevel.NONE)
-    long idMessage ;
+    @Column(name = "ms_id")
+    private long ms_id;
 
-    String message ;
-    String response ;
+    @Column(name = "chat_id")
+    private long chat_id;
 
-    @Temporal(TemporalType.DATE)
-    Date sendingDate ;
+    @Column(name = "sender")
+    private String sender;
 
-    boolean isSeen ;
+    @Column(name = "t_stamp")
+    private String t_stamp;
+
+    @Column(name = "content")
+    private String content;
+
+    public Messaging() {}
+
+    public Messaging(String sender, String t_stamp, String content, Long chat_id) {
+        this.sender = sender;
+        this.t_stamp = t_stamp;
+        this.content = content;
+        this.chat_id = chat_id;
+    }
+
+
 
     @ManyToOne
     User userMessaging ;
