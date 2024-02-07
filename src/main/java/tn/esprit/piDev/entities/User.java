@@ -67,7 +67,7 @@ public class User implements Serializable {
     private Set<Application> applications;
 
     @OneToMany(cascade = CascadeType.ALL, mappedBy="userMessaging")
-    private Set<Messaging> messages;
+    private Set<Message> messages;
 
     @OneToMany(cascade = CascadeType.ALL, mappedBy="userAuction")
     private Set<Auctions> auctions;
