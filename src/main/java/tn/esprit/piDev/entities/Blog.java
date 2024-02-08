@@ -1,5 +1,6 @@
 package tn.esprit.piDev.entities;
 
+import com.fasterxml.jackson.annotation.JsonIgnore;
 import jakarta.persistence.*;
 import lombok.*;
 import lombok.experimental.FieldDefaults;
@@ -28,10 +29,11 @@ public class Blog implements Serializable {
     Date publishDate ;
 
     String title ;
-
+    String content;
     String Image;
     @Enumerated(EnumType.STRING)
     Categorie categorie;
+    @JsonIgnore
     @ManyToOne
     User userBlog ;
 }

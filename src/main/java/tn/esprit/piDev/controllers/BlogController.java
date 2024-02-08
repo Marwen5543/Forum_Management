@@ -15,6 +15,7 @@ import java.util.List;
 @Slf4j
 @RestController
 @RequestMapping("/blog")
+@CrossOrigin(origins = "http://localhost:4200/**")
 public class BlogController {
     @Autowired
     private BlogService serv;
