@@ -12,3 +12,4 @@
 2024-02-07T01:29:27.294+01:00  INFO 34756 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
 2024-02-07T01:29:28.367+01:00  WARN 34756 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
 2024-02-07T01:29:29.585+01:00  INFO 34756 --- [main] t.e.piDev.ForumManagementApplication     : Started ForumManagementApplication in 6.174 seconds (process running for 6.923)
+//test
