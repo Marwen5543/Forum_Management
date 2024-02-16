@@ -36,6 +36,7 @@ public class BlogService implements IBlogService{
 
     @Override
     public void AddBlog(Blog blog) {
+
         repo.save(blog);
     }
 }

@@ -7,6 +7,7 @@ import lombok.experimental.FieldDefaults;
 import tn.esprit.piDev.entities.enumerations.Categorie;
 
 import java.io.Serializable;
+import java.sql.Blob;
 import java.util.Date;
 
 @Entity
@@ -30,7 +31,9 @@ public class Blog implements Serializable {
 
     String title ;
     String content;
-    String Image;
+
+    @Lob
+    byte[]  image;
     @Enumerated(EnumType.STRING)
     Categorie categorie;
     @JsonIgnore
