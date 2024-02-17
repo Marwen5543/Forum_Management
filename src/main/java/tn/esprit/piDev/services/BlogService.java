@@ -3,9 +3,11 @@ package tn.esprit.piDev.services;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
+import org.springframework.web.multipart.MultipartFile;
 import tn.esprit.piDev.entities.Blog;
 import tn.esprit.piDev.repositories.BlogRepository;
 
+import java.io.IOException;
 import java.util.List;
 
 @Slf4j
@@ -35,8 +37,8 @@ public class BlogService implements IBlogService{
     }
 
     @Override
-    public void AddBlog(Blog blog) {
+    public Blog AddBlog(Blog blog) {
 
-        repo.save(blog);
+        return repo.save(blog);
     }
 }

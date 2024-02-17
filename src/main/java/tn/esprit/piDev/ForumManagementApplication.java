@@ -8,6 +8,7 @@ import org.springframework.context.annotation.ComponentScan;
 import org.springframework.context.annotation.EnableAspectJAutoProxy;
 import org.springframework.data.jpa.repository.config.EnableJpaRepositories;
 import org.springframework.scheduling.annotation.EnableScheduling;
+import tn.esprit.piDev.config.CorsConfig;
 
 
 @SpringBootApplication
@@ -16,10 +17,12 @@ import org.springframework.scheduling.annotation.EnableScheduling;
 @ComponentScan(basePackages = {"tn.esprit.piDev.repositories","tn.esprit.piDev.controllers","tn.esprit.piDev.services","tn.esprit.piDev.config"})
 @EnableJpaRepositories(basePackages = "tn.esprit.piDev.repositories")
 @EnableAspectJAutoProxy
-public class ForumManagementApplication {
+public class ForumManagementApplication extends CorsConfig {
 
     public static void main(String[] args) {
         SpringApplication.run(ForumManagementApplication.class, args);
     }
+
+
 
 }

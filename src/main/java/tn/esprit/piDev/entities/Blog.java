@@ -32,8 +32,9 @@ public class Blog implements Serializable {
     String title ;
     String content;
 
-    @Lob
-    byte[]  image;
+   // @Lob
+    //byte[]  image;
+    String image;
     @Enumerated(EnumType.STRING)
     Categorie categorie;
     @JsonIgnore

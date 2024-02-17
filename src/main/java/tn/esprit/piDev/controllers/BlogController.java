@@ -1,15 +1,21 @@
 package tn.esprit.piDev.controllers;
 
 
+import jakarta.validation.Valid;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.format.annotation.DateTimeFormat;
+import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
+import org.springframework.web.multipart.MultipartFile;
 import tn.esprit.piDev.entities.Blog;
 import tn.esprit.piDev.entities.User;
 import tn.esprit.piDev.services.BlogService;
 import tn.esprit.piDev.services.UserServiceImpl;
 
+import java.io.IOException;
+import java.util.Date;
 import java.util.List;
 
 @Slf4j
@@ -50,11 +56,14 @@ public class BlogController {
         }
     }
 
+
+
+
     @PostMapping("addB")
-    public ResponseEntity<String> AddBloc(@RequestBody Blog blog) {
-        log.info("Add successful");
-        serv.AddBlog(blog);
-        return ResponseEntity.ok("Ajouté avec succès");
+    public Blog AddBloc(@RequestBody Blog blog) {
+        return serv.AddBlog(blog);
+
     }
+
 
 }
