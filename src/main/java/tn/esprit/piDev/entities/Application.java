@@ -17,7 +17,7 @@ import java.io.Serializable;
 public class Application implements Serializable {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    @Setter(AccessLevel.NONE)
+
     long idApplication ;
 
     boolean discussion ;
@@ -29,4 +29,5 @@ public class Application implements Serializable {
 
     @OneToOne(mappedBy="applicationInterview")
     private Interview interviewApplication;
+
 }

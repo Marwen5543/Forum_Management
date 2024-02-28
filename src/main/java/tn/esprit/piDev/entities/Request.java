@@ -20,16 +20,15 @@ public class Request implements Serializable {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Setter(AccessLevel.NONE)
     long idRequest ;
-    String requestContent;
     String requestTitle ;
+    String requestContent;
+    String requestField;
 
     @Temporal(TemporalType.DATE)
     Date postingDate ;
-    String cv ;
 
-    public void setPostingDate(Date postingDate) {
-        this.postingDate = postingDate;
-    }
+    String location ;
+    String cv ;
 
     @ManyToOne
     User userRequest ;
