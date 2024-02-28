@@ -16,8 +16,5 @@ public class CorsConfig implements WebMvcConfigurer {
                 .allowedHeaders("*")
                 .allowCredentials(true);
     }
-    @Override
-    public void addFormatters(FormatterRegistry registry) {
-        registry.addConverter(new MultipartFileToByteArrayConverter());
-    }
+
 }
