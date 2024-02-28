@@ -10,7 +10,7 @@ import java.util.List;
 @Service
 @AllArgsConstructor
 @Slf4j
-public class RequestService {
+public class RequestService implements IRequestService {
     RequestRepository requestRepository;
 
     public List<Request> retrieveAllRequests() {
