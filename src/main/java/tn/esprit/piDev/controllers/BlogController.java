@@ -33,8 +33,8 @@ public class BlogController {
         return serv.findAll();
     }
 
-    @DeleteMapping("DeleteB")
-    public String deleteBloc(@RequestParam("id") Long id) {
+    @DeleteMapping("deleteB/{id}")
+    public String deleteBloc(@PathVariable Long id) {
         serv.deleteBlog(id);
         return "Deleted Successfully";
     }
