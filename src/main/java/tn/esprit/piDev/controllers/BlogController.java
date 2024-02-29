@@ -47,13 +47,9 @@ public class BlogController {
     }
 
     @GetMapping("/afficheB/{id}")
-    public ResponseEntity<Blog> findById(@PathVariable Long id) {
-        List<Blog> bloc = serv.findById(id);
-        if (bloc != null) {
-            return ResponseEntity.ok((Blog) bloc);
-        } else {
-            return ResponseEntity.notFound().build();
-        }
+    public  Blog  findById(@PathVariable Long id) {
+        return serv.findById(id);
+
     }
 
 
