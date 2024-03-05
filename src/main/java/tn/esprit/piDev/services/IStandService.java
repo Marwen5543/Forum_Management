@@ -10,5 +10,5 @@ public interface IStandService {
     public Stand UpdateStand(Stand stand);
     public Stand findById (Long id);
     public Stand AddStand (Stand stand);
-
+    boolean assignStandToUser(Long standId, Long userId);
 }
