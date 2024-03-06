@@ -1,5 +1,7 @@
 package tn.esprit.piDev.entities;
 
+import com.fasterxml.jackson.annotation.JsonIgnore;
+import com.fasterxml.jackson.annotation.JsonManagedReference;
 import jakarta.persistence.*;
 import lombok.*;
 import lombok.experimental.FieldDefaults;
@@ -36,7 +38,7 @@ public class Stand implements Serializable {
     String immatriculationStand ;
 
     @ManyToOne
-    User userStand ;
+    User userStand;
 
 
 }
