@@ -9,6 +9,7 @@ import tn.esprit.piDev.entities.enumerations.Pack;
 
 import java.io.Serializable;
 import java.util.Date;
+import java.util.List;
 
 @Entity
 @Getter
@@ -31,7 +32,10 @@ public class Stand implements Serializable {
     Pack pack ;
 
     float price ;
-    String Gallery ;
+    @ElementCollection
+    @CollectionTable(name = "stand_gallery", joinColumns = @JoinColumn(name = "idStand"))
+    @Column(name = "photo_url")
+    List<String> gallery;
     boolean isReserved ;
     boolean isFinished ;
     boolean isPartner ;
@@ -39,6 +43,7 @@ public class Stand implements Serializable {
 
     @ManyToOne
     User userStand;
+
 
 
 }

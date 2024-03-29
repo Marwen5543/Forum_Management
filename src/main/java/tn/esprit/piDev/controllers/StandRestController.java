@@ -46,6 +46,17 @@ public class StandRestController {
         Stand stand = standService.UpdateStand(s);
         return stand;
     }
+//    @GetMapping("/{standId}")
+//    public ResponseEntity<List<Object[]>> getStandWithPhotos(@PathVariable Long standId) {
+//        List<Object[]> standsWithPhotos = standService.findStandWithPhotosById(standId);
+//        return ResponseEntity.ok(standsWithPhotos);
+//    }
+
+    @GetMapping("/stand/{standId}/images")
+    public ResponseEntity<List<String>> getStandImages(@PathVariable Long standId) {
+        List<String> imageNames = standService.getStandImages(standId); // Assuming standService has a method to retrieve image names
+        return ResponseEntity.ok(imageNames);
+    }
 
     @PostMapping("/assign/{standId}/user/{userId}")
     public ResponseEntity<String> assignStandToUser(@PathVariable Long standId, @PathVariable Long userId) {

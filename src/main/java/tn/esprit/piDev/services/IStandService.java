@@ -11,4 +11,8 @@ public interface IStandService {
     public Stand findById (Long id);
     public Stand AddStand (Stand stand);
     boolean assignStandToUser(Long standId, Long userId);
-}
+    public List<Object[]> findStandWithPhotosById(Long standId) ;
+    List<String> getStandImages(Long standId);
+
+
+    }

@@ -45,6 +45,10 @@ public class StandService implements IStandService{
         repo.save(stand);
         return stand;
     }
+    public List<Object[]> findStandWithPhotosById(Long standId) {
+        return repo.findStandWithPhotosById(standId);
+    }
+
     @Override
     public boolean assignStandToUser(Long standId, Long userId) {
         Optional<Stand> standOptional = repo.findById(standId);
@@ -68,9 +72,19 @@ public class StandService implements IStandService{
 
         User user = userOptional.get();
         stand.setUserStand(user);
+        stand.setReserved(true);
         repo.save(stand);
         log.info("Stand with ID {} assigned to user with ID {} successfully.", standId, userId);
         return true;
+    }
+
+    @Override
+    public List<String> getStandImages(Long standId) {
+        Stand stand = repo.findById(standId).orElse(null);
+        if (stand != null) {
+            return stand.getGallery();
+        }
+        return null;
     }
 
 
