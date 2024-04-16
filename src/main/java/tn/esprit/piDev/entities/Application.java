@@ -22,6 +22,8 @@ public class Application implements Serializable {
 
     boolean discussion ;
     boolean isAccepted ;
+    String applicationCV ;
+    String notes;
 
     @ManyToOne
     Offer offerApplication;
