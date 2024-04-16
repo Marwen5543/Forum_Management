@@ -2,6 +2,7 @@ package tn.esprit.piDev.services;
 import lombok.AllArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.stereotype.Service;
+import tn.esprit.piDev.entities.Application;
 import tn.esprit.piDev.entities.Request;
 import tn.esprit.piDev.repositories.RequestRepository;
 
@@ -33,8 +34,8 @@ public class RequestService implements IRequestService {
     }
 
     public Request modifyRequest(Request request) {
-        Request r = requestRepository.save(request);
-        return r;
+        return requestRepository.save(request);
+
     }
 
     public void removeRequest(Long requestId) {

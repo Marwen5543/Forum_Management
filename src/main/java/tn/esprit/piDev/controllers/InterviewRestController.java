@@ -19,23 +19,27 @@ public class InterviewRestController {
     InterviewService interviewService;
 
 
+    @CrossOrigin("http://localhost:4200")
     @GetMapping("/retrieve-all-interviews")
     public List<Interview> getInterviews() {
         List<Interview> listInterviews = interviewService.retrieveAllInterviews() ;
         return listInterviews ;
     }
 
+    @CrossOrigin("http://localhost:4200")
     @PostMapping("/add-interview")
     public Interview  addInterview(@RequestBody Interview i) {
         Interview interview=interviewService.addInterview(i) ;
         return interview ;
     }
 
+    @CrossOrigin("http://localhost:4200")
     @DeleteMapping("/remove-interview/{idInterview}")
     public void removeInterview(@PathVariable("idInterview") long idInterview) {
         interviewService.removeInterview(idInterview);
     }
 
+    @CrossOrigin("http://localhost:4200")
     @PutMapping("/modify-interview")
     public Interview modifyInterview(@RequestBody Interview i) {
         Interview interview=interviewService.modifyInterview(i) ;
