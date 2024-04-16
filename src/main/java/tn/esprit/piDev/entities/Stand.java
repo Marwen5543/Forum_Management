@@ -1,5 +1,7 @@
 package tn.esprit.piDev.entities;
 
+import com.fasterxml.jackson.annotation.JsonIgnore;
+import com.fasterxml.jackson.annotation.JsonManagedReference;
 import jakarta.persistence.*;
 import lombok.*;
 import lombok.experimental.FieldDefaults;
@@ -7,6 +9,7 @@ import tn.esprit.piDev.entities.enumerations.Pack;
 
 import java.io.Serializable;
 import java.util.Date;
+import java.util.List;
 
 @Entity
 @Getter
@@ -29,14 +32,18 @@ public class Stand implements Serializable {
     Pack pack ;
 
     float price ;
-    String Gallery ;
+    @ElementCollection
+    @CollectionTable(name = "stand_gallery", joinColumns = @JoinColumn(name = "idStand"))
+    @Column(name = "photo_url")
+    List<String> gallery;
     boolean isReserved ;
     boolean isFinished ;
     boolean isPartner ;
     String immatriculationStand ;
 
     @ManyToOne
-    User userStand ;
+    User userStand;
+
 
 
 }

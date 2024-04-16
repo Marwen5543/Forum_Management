@@ -5,6 +5,7 @@ import lombok.*;
 import lombok.experimental.FieldDefaults;
 
 import java.io.Serializable;
+import java.util.Date;
 
 @Entity
 @Getter
@@ -19,7 +20,14 @@ public class Request implements Serializable {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Setter(AccessLevel.NONE)
     long idRequest ;
+    String requestTitle ;
+    String requestContent;
+    String requestField;
 
+    @Temporal(TemporalType.DATE)
+    Date postingDate ;
+
+    String location ;
     String cv ;
 
     @ManyToOne
