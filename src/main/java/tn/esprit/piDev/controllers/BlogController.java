@@ -39,8 +39,8 @@ public class BlogController {
         return "Deleted Successfully";
     }
 
-    @PutMapping("updateB/{id}")
-    public String updateBloc(@PathVariable("id") Long id, @RequestBody Blog blog){
+    @PutMapping("updateB")
+    public String updateBloc( @RequestBody Blog blog){
         //blog.setUserBlog(id);
         serv.UpdateBlog(blog);
         return "Updated successfully";

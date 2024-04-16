@@ -2,15 +2,14 @@ package tn.esprit.piDev.services;
 
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
-import tn.esprit.piDev.entities.ChatMessage;
-import tn.esprit.piDev.repositories.ChatMessageRepository;
+import tn.esprit.piDev.repositories.ChatDAO;
 
 import java.util.ArrayList;
 import java.util.List;
 @Service
 @RequiredArgsConstructor
 public class ChatMessageService {
-    private final ChatMessageRepository repository;
+   /* private final ChatDAO repository;
     private final ChatRoomService chatRoomService;
 
     public ChatMessage save(ChatMessage chatMessage) {
@@ -25,5 +24,5 @@ public class ChatMessageService {
     public List<ChatMessage> findChatMessages(String senderId, String recipientId) {
         var chatId = chatRoomService.getChatRoomId(senderId, recipientId, false);
         return chatId.map(repository::findByChatId).orElse(new ArrayList<>());
-    }
+    }*/
 }

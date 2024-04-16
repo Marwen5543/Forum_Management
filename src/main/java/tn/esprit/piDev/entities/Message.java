@@ -8,14 +8,15 @@ import java.io.Serializable;
 
 @Entity(name="Message")
 @Table(name = "MESSAGES")
-
+@Getter
+@Setter
 @AllArgsConstructor
-@Builder
+@NoArgsConstructor
+@EqualsAndHashCode
 @ToString
-@FieldDefaults(level = AccessLevel.PRIVATE)
 
 
-public class Message implements Serializable {
+public class Message {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Column(name = "ms_id")
@@ -32,55 +33,6 @@ public class Message implements Serializable {
 
     @Column(name = "content")
     private String content;
-
-    public Message() {}
-
-    public Message(String sender, String t_stamp, String content, Long chat_id) {
-        this.sender = sender;
-        this.t_stamp = t_stamp;
-        this.content = content;
-        this.chat_id = chat_id;
-    }
-
-    public long getMs_id() {
-        return ms_id;
-    }
-
-    public void setMs_id(Long ms_id) {
-        this.ms_id = ms_id;
-    }
-
-    public long getChat_id() {
-        return chat_id;
-    }
-
-    public void setChat_id(Long chat_id) {
-        this.chat_id = chat_id;
-    }
-
-    public String getSender() {
-        return sender;
-    }
-
-    public void setSender(String sender) {
-        this.sender = sender;
-    }
-
-    public String getT_stamp() {
-        return t_stamp;
-    }
-
-    public void setT_stamp (String t_stamp) {
-        this.t_stamp = t_stamp;
-    }
-
-    public String getContent() {
-        return content;
-    }
-
-    public void setContent(String content) {
-        this.content = content;
-    }
 
 
     @ManyToOne

@@ -30,6 +30,8 @@ public class Blog implements Serializable {
     Date publishDate ;
 
     String title ;
+
+    @Column(length = 10000)
     String content;
 
    // @Lob
