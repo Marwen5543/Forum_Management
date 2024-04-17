@@ -1,8 +1,9 @@
 
 const environment = {
-  apiKey: 'AIzaSyDnEcpwBvzRj8UzBNGWgp0cv7rTadfiMpc',
+  apiKey: 'AIzaSyDCGmkxDXNCMW4wBfi-fQuhVAIVlfMP2Hc',
   //databaseURL: 'https://console.firebase.google.com/u/1/project/chat-bf028/database/chat-bf028-default-rtdb/data/~2F'
-  databaseURL: 'https://chat-bf028-default-rtdb.firebaseio.com'
+  databaseURL: 'https://chat-7b2a6-default-rtdb.firebaseio.com'
+  
 };
 
 export default environment;

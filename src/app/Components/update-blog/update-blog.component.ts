@@ -16,6 +16,7 @@ export class UpdateBlogComponent implements OnInit {
   postForm!: FormGroup;
   categories = Object.values(Categorie);
   idBlog?: any;
+  img :any ;
 
   constructor(
     private fb: FormBuilder,
@@ -26,6 +27,7 @@ export class UpdateBlogComponent implements OnInit {
 
   ngOnInit(): void {
     this.postForm = this.fb.group({
+
       title: ['', Validators.required],
       content: ['', Validators.required],
       publishDate: ['', Validators.required],
@@ -48,6 +50,7 @@ export class UpdateBlogComponent implements OnInit {
     this.blogservice.getArticleById(blogId).subscribe((blogDetails: any) => {
       // Populate the form fields with the existing blog data
       console.log(blogDetails)
+      this.img = blogDetails.image;
       this.postForm.patchValue({
         title: blogDetails.title,
         content: blogDetails.content,
@@ -61,6 +64,8 @@ export class UpdateBlogComponent implements OnInit {
   async onSubmit() {
     if (this.postForm.valid) {
       let updatedArticle = this.postForm.value;
+      updatedArticle.idBlog = this.idBlog;
+      updatedArticle.image = this.img;
       // if (this.fileupload) {
       //   const filename = await this.uploadFile(this.fileupload);
       //   updatedArticle.image = filename;
@@ -69,6 +74,7 @@ export class UpdateBlogComponent implements OnInit {
       // Assuming you have a method in blogService to update the article
       this.blogservice.updateArticle(updatedArticle).subscribe();
       this.router.navigate(['/blog']);
+
     } else {
       console.error('Form is invalid');
     }
