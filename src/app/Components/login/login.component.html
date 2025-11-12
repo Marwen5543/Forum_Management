@@ -1,7 +1,10 @@
 <div class="container">
     <form class="example-form" [formGroup]="loginForm" (ngSubmit)="onFormSubmit(loginForm.value)">
+      <br>
+      <br>
         <h2>Please login using your nickname</h2>
         <mat-form-field class="example-full-width">
+          <br><br><br><br><br><br>
           <mat-label>Nickname</mat-label>
           <input matInput placeholder="Enter your nickname" formControlName="nickname"
                   [errorStateMatcher]="matcher">

@@ -57,7 +57,7 @@ import { FormBuilder } from '@angular/forms';
 import { RequestadminComponent } from './Components/requestadmin/requestadmin.component';
 import { ConfirmapplicationComponent } from './Components/confirmapplication/confirmapplication.component';
 import { MatChipsModule } from '@angular/material/chips';
-import { NgxPaginationModule } from 'ngx-pagination';
+// import { NgxPaginationModule } from 'ngx-pagination';
 import { ResumeComponent } from './resume/resume.component';
 import { MatDatepickerModule } from '@angular/material/datepicker';
 import { ApplyComponent } from './Components/apply/apply.component';
@@ -138,7 +138,7 @@ import { MakeinterviewComponent } from './Components/makeinterview/makeinterview
     MatSnackBarModule,
     MatSidenavModule,
     MatChipsModule,
-    NgxPaginationModule
+    // NgxPaginationModule
 
   ],
   providers: [DatePipe,

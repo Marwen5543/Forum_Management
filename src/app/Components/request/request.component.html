@@ -28,7 +28,7 @@
 
       <div class="row position-relative  align-items-center ">
         <div class="card"
-          *ngFor="let request of filteredRequests | paginate: { itemsPerPage: itemsPerPage, currentPage: p }">
+          *ngFor="let request of filteredRequests ">
 
           <h3 class="blog-title"> {{ request.requestTitle }}</h3>
 
@@ -59,10 +59,7 @@
 
     <!--Paginator-->
 
-    <div class="ngx-pagination">
-      <pagination-controls (pageChange)="p = $event"></pagination-controls>
 
     </div>
-  </div>
 
 </main>
